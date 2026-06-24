@@ -1,0 +1,1 @@
+This folder demonstrates premium file workflow deliverables: preview CSV, operation log CSV/JSON, summary JSON, undo manifest JSON, file size summary JSON, HTML report, organized output folders, and backup copies.

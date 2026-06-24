@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260">
+<rect width="900" height="260" fill="#f8fafc"/>
+<rect x="40" y="70" width="180" height="120" rx="18" fill="#dbeafe"/>
+<text x="130" y="130" text-anchor="middle" font-size="22" fill="#1e3a8a">Messy Files</text>
+<rect x="360" y="70" width="180" height="120" rx="18" fill="#e0f2fe"/>
+<text x="450" y="130" text-anchor="middle" font-size="22" fill="#0c4a6e">Preview + Backup</text>
+<rect x="680" y="70" width="180" height="120" rx="18" fill="#dcfce7"/>
+<text x="770" y="130" text-anchor="middle" font-size="22" fill="#166534">Organized Output</text>
+<path d="M220 130 H360" stroke="#334155" stroke-width="4"/>
+<path d="M540 130 H680" stroke="#334155" stroke-width="4"/>
+</svg>
